@@ -1,0 +1,46 @@
+{
+  "prefix": "vik_pg_roi_depth_grasp_001",
+  "target": {
+    "gemini": {
+      "object_detected": true,
+      "target_label": "cube",
+      "target_point": [
+        652,
+        345
+      ],
+      "confidence": 0.98,
+      "reason": "회색 정육면체 형태의 큐브가 명확하게 보입니다."
+    },
+    "target_x": 315.2,
+    "target_y": 689.0666666666667,
+    "depth_x": 197,
+    "depth_y": 323,
+    "depth_mm": 550.0,
+    "rgb_path": "vik_pg_roi_depth_grasp_001_policy_rgb.png",
+    "depth_path": "vik_pg_roi_depth_grasp_001_policy_depth.npy"
+  },
+  "correction": {
+    "dx_px": 10.199999999999989,
+    "dy_px": 34.06666666666672,
+    "dz_mm": -45.0
+  },
+  "ik_xyz": [
+    0.28403999999999996,
+    -0.024900000000000005,
+    0.05
+  ],
+  "ik_joint_deg": {
+    "1": 5.796195794600872,
+    "2": -20.267096754866923,
+    "3": 68.4608165722742,
+    "4": -18.89444052601736
+  },
+  "servo_pose": {
+    "1": 183.79619579460086,
+    "2": 157.7329032451331,
+    "3": 246.4608165722742,
+    "4": 161.10555947398265,
+    "5": 180.0,
+    "6": 180.0
+  }
+}

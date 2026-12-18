@@ -1,0 +1,184 @@
+[
+  {
+    "phase": "approach_early",
+    "samples": 684,
+    "train_samples": 577,
+    "val_samples": 107,
+    "best_epoch": 30,
+    "train_mae": 1.9979019165039062,
+    "train_rmse": 3.7124037742614746,
+    "val_mae": 2.9711928367614746,
+    "val_rmse": 5.409756183624268,
+    "val_mae_axis": [
+      2.05185604095459,
+      5.017087936401367,
+      3.816633462905884,
+      0.4633147418498993,
+      6.471103668212891,
+      0.0071598137728869915
+    ],
+    "model_path": "teleop_so101/models/subphase_split/approach_early_target_delta_mlp.npz",
+    "val_episodes": [
+      "teleop_success_017",
+      "teleop_success_018",
+      "teleop_success_019",
+      "teleop_success_020"
+    ]
+  },
+  {
+    "phase": "approach_mid",
+    "samples": 675,
+    "train_samples": 570,
+    "val_samples": 105,
+    "best_epoch": 1,
+    "train_mae": 3.2602992057800293,
+    "train_rmse": 6.73356294631958,
+    "val_mae": 4.386682987213135,
+    "val_rmse": 8.550827026367188,
+    "val_mae_axis": [
+      1.3533873558044434,
+      2.7831077575683594,
+      2.0458385944366455,
+      1.1955246925354004,
+      13.380830764770508,
+      5.561412811279297
+    ],
+    "model_path": "teleop_so101/models/subphase_split/approach_mid_target_delta_mlp.npz",
+    "val_episodes": [
+      "teleop_success_017",
+      "teleop_success_018",
+      "teleop_success_019",
+      "teleop_success_020"
+    ]
+  },
+  {
+    "phase": "approach_late",
+    "samples": 705,
+    "train_samples": 595,
+    "val_samples": 110,
+    "best_epoch": 10,
+    "train_mae": 0.9897790551185608,
+    "train_rmse": 1.8393175601959229,
+    "val_mae": 1.7052005529403687,
+    "val_rmse": 3.3551480770111084,
+    "val_mae_axis": [
+      0.842575192451477,
+      1.496860384941101,
+      1.265961766242981,
+      0.6675978899002075,
+      0.8944387435913086,
+      5.063770771026611
+    ],
+    "model_path": "teleop_so101/models/subphase_split/approach_late_target_delta_mlp.npz",
+    "val_episodes": [
+      "teleop_success_017",
+      "teleop_success_018",
+      "teleop_success_019",
+      "teleop_success_020"
+    ]
+  },
+  {
+    "phase": "grasp",
+    "samples": 198,
+    "train_samples": 156,
+    "val_samples": 42,
+    "best_epoch": 1,
+    "train_mae": 0.9853162169456482,
+    "train_rmse": 2.111644744873047,
+    "val_mae": 0.9035032391548157,
+    "val_rmse": 1.9892833232879639,
+    "val_mae_axis": [
+      0.21695584058761597,
+      0.33328670263290405,
+      0.4027644693851471,
+      0.19910180568695068,
+      0.19527380168437958,
+      4.073636531829834
+    ],
+    "model_path": "teleop_so101/models/subphase_split/grasp_target_delta_mlp.npz",
+    "val_episodes": [
+      "teleop_success_017",
+      "teleop_success_018",
+      "teleop_success_019",
+      "teleop_success_020"
+    ]
+  },
+  {
+    "phase": "lift",
+    "samples": 585,
+    "train_samples": 491,
+    "val_samples": 94,
+    "best_epoch": 70,
+    "train_mae": 0.5459151864051819,
+    "train_rmse": 1.1250343322753906,
+    "val_mae": 1.429930329322815,
+    "val_rmse": 2.5750956535339355,
+    "val_mae_axis": [
+      0.773821234703064,
+      4.155189037322998,
+      2.5392587184906006,
+      0.23595348000526428,
+      0.20381788909435272,
+      0.671541154384613
+    ],
+    "model_path": "teleop_so101/models/subphase_split/lift_target_delta_mlp.npz",
+    "val_episodes": [
+      "teleop_success_017",
+      "teleop_success_018",
+      "teleop_success_019",
+      "teleop_success_020"
+    ]
+  },
+  {
+    "phase": "move_to_box",
+    "samples": 612,
+    "train_samples": 513,
+    "val_samples": 99,
+    "best_epoch": 30,
+    "train_mae": 1.3756805658340454,
+    "train_rmse": 2.6742711067199707,
+    "val_mae": 1.6505260467529297,
+    "val_rmse": 2.6803321838378906,
+    "val_mae_axis": [
+      0.8379682898521423,
+      3.212672710418701,
+      3.5827481746673584,
+      1.8244032859802246,
+      0.22556982934474945,
+      0.21979378163814545
+    ],
+    "model_path": "teleop_so101/models/subphase_split/move_to_box_target_delta_mlp.npz",
+    "val_episodes": [
+      "teleop_success_017",
+      "teleop_success_018",
+      "teleop_success_019",
+      "teleop_success_020"
+    ]
+  },
+  {
+    "phase": "release",
+    "samples": 916,
+    "train_samples": 752,
+    "val_samples": 164,
+    "best_epoch": 1,
+    "train_mae": 1.9530668258666992,
+    "train_rmse": 3.874758005142212,
+    "val_mae": 3.115342617034912,
+    "val_rmse": 6.521936416625977,
+    "val_mae_axis": [
+      0.47310638427734375,
+      6.191299915313721,
+      7.986294746398926,
+      1.181947946548462,
+      0.17991359531879425,
+      2.679494857788086
+    ],
+    "model_path": "teleop_so101/models/subphase_split/release_target_delta_mlp.npz",
+    "val_episodes": [
+      "teleop_success_017",
+      "teleop_success_018",
+      "teleop_success_019",
+      "teleop_success_020"
+    ]
+  }
+]

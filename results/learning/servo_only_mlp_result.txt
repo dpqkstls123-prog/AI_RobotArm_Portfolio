@@ -1,0 +1,24 @@
+Servo-only MLP baseline result
+
+Dataset:
+- teleop_success_001 ~ teleop_success_020
+- samples: 4375
+- input: leader_servo_deg 11~16 + follower_servo_deg 1~6
+- target: action_servo_deg 1~6
+
+Model:
+- numpy MLP 12 -> 64 -> 64 -> 6
+- best validation around epoch 100
+
+Validation:
+- MAE all: 2.3813 deg
+- RMSE all: 3.5105 deg
+- ID1 base MAE: 1.0722
+- ID2 shoulder MAE: 3.0871
+- ID3 elbow MAE: 3.0763
+- ID4 wrist pitch MAE: 2.1517
+- ID5 wrist roll MAE: 3.8194
+- ID6 gripper MAE: 1.0809
+
+Saved model:
+- teleop_so101/models/servo_only_mlp_numpy.npz

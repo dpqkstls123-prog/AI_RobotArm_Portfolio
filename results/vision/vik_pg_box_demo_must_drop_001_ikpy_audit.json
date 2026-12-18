@@ -1,0 +1,46 @@
+{
+  "prefix": "vik_pg_box_demo_must_drop_001",
+  "target": {
+    "gemini": {
+      "object_detected": true,
+      "target_label": "cube",
+      "target_point": [
+        693,
+        333
+      ],
+      "confidence": 0.95,
+      "reason": "테이블 위에 있는 작은 회색 정육면체(cube)를 찾았습니다."
+    },
+    "target_x": 299.2,
+    "target_y": 733.8666666666667,
+    "depth_x": 187,
+    "depth_y": 344,
+    "depth_mm": 533.0,
+    "rgb_path": "vik_pg_box_demo_must_drop_001_policy_rgb.png",
+    "depth_path": "vik_pg_box_demo_must_drop_001_policy_depth.npy"
+  },
+  "correction": {
+    "dx_px": -5.800000000000011,
+    "dy_px": 78.86666666666667,
+    "dz_mm": -62.0
+  },
+  "ik_xyz": [
+    0.27636000000000005,
+    -0.002900000000000006,
+    0.04000000000000001
+  ],
+  "ik_joint_deg": {
+    "1": 0.6972260241624084,
+    "2": -17.18113424075352,
+    "3": 74.92095734326448,
+    "4": -29.99526485880899
+  },
+  "servo_pose": {
+    "1": 178.6972260241624,
+    "2": 160.81886575924648,
+    "3": 252.9209573432645,
+    "4": 150.00473514119102,
+    "5": 180.0,
+    "6": 180.0
+  }
+}

@@ -1,0 +1,3 @@
+ServoModel,Voltage_V,StallTorque_kgcm,Note
+STS3215 7.4V 19kg class,7.4,19.5,기본 SO-101 구동용 후보
+STS3215 12V 30kg class,12,30,더 높은 토크와 12V 구성을 위한 후보

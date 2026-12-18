@@ -1,0 +1,8 @@
+JointName,JointType,ChildLink,OriginX_mm,OriginY_mm,OriginZ_mm,OffsetDistance_mm,AxisX,AxisY,AxisZ,LowerLimit_rad,UpperLimit_rad,LowerLimit_deg,UpperLimit_deg
+shoulder_pan,revolute,shoulder_link,38.8353,-8.97657e-06,62.4,73.4978947051552,0,0,1,-1.91986,1.91986,-109.999875255986,109.999875255986
+shoulder_lift,revolute,upper_arm_link,-30.3992,-18.2778,-54.2,64.7752216011647,0,0,1,-1.74533,1.74533,-100.000042857568,100.000042857568
+elbow_flex,revolute,lower_arm_link,-112.57,-28,1.73763e-13,116.000021120688,0,0,1,-1.69,1.69,-96.8298673771091,96.8298673771091
+wrist_flex,revolute,wrist_link,-134.9,5.2,3.62355e-14,135.000185185058,0,0,1,-1.65806,1.65806,-94.9998401794613,94.9998401794613
+wrist_roll,revolute,gripper_link,5.55112e-14,-61.1,18.1,63.7245635528404,0,0,1,-2.74385,2.84121,-157.211024616971,162.789341710365
+gripper,revolute,moving_jaw_so101_v1_link,20.2,18.8,-23.4,36.180657816021,0,0,1,-0.174533,1.74533,-10.0000042857568,100.000042857568
+gripper_frame_joint,fixed,gripper_frame_link,-7.9,-0.218121,-98.1274,98.4451329804102,NaN,NaN,NaN,0,0,0,0

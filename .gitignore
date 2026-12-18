@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+*.pyc
+__pycache__/
+.venv/
+Library/
+Temp/
+obj/
+Logs/
+UserSettings/
+.vs/
+slprj/
+*.slxc
+*.autosave
+datasets/raw_teleop/

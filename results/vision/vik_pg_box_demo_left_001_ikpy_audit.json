@@ -1,0 +1,46 @@
+{
+  "prefix": "vik_pg_box_demo_left_001",
+  "target": {
+    "gemini": {
+      "object_detected": true,
+      "target_label": "cube",
+      "target_point": [
+        695,
+        320
+      ],
+      "confidence": 0.95,
+      "reason": "회색 정육면체(cube)가 하단 왼쪽에 선명하게 보임"
+    },
+    "target_x": 289.6,
+    "target_y": 733.8666666666667,
+    "depth_x": 181,
+    "depth_y": 344,
+    "depth_mm": 541.0,
+    "rgb_path": "vik_pg_box_demo_left_001_policy_rgb.png",
+    "depth_path": "vik_pg_box_demo_left_001_policy_depth.npy"
+  },
+  "correction": {
+    "dx_px": -15.399999999999977,
+    "dy_px": 78.86666666666667,
+    "dz_mm": -54.0
+  },
+  "ik_xyz": [
+    0.28148,
+    -0.007699999999999989,
+    0.05
+  ],
+  "ik_joint_deg": {
+    "1": 1.8153662594454871,
+    "2": -20.328591758266345,
+    "3": 72.88121334702343,
+    "4": -26.121994182525683
+  },
+  "servo_pose": {
+    "1": 179.81536625944548,
+    "2": 157.67140824173364,
+    "3": 250.88121334702345,
+    "4": 153.87800581747433,
+    "5": 180.0,
+    "6": 180.0
+  }
+}
